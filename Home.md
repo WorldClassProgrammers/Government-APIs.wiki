@@ -7,3 +7,4 @@ link to
 * [Team Skill Datasheet](https://docs.google.com/spreadsheets/d/1LEf5h4uIVTFKZzeu9io--f1So8DK-hZqu0aDajcrFTo/edit?usp=sharing)
 * [APIs JSON format](https://codeshare.io/dwA9YR)
 * [Database Design](https://www.figma.com/file/Uo93T0dabbvsBekNB4yDIj/Untitled?node-id=0%3A1)
+* [Budget Plan](https://docs.google.com/spreadsheets/d/19NCo9d5orwrmvNgDK4FYuY4bC9cEkzL4_HHXduuNfgI/edit#gid=0)
