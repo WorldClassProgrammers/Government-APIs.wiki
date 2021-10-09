@@ -9,3 +9,4 @@ link to
 * [APIs JSON format](https://codeshare.io/dwA9YR)
 * [Database Design](https://www.figma.com/file/Uo93T0dabbvsBekNB4yDIj/Untitled?node-id=0%3A1)
 * [Budget Plan](https://docs.google.com/spreadsheets/d/19NCo9d5orwrmvNgDK4FYuY4bC9cEkzL4_HHXduuNfgI/edit#gid=0)
+* [Development Process Measurement](https://docs.google.com/document/d/1rT3SJUwy5FcSP1yQIwI7cGakjH18EPQiwuM3vUX5LRw/edit)
