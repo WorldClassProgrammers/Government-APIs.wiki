@@ -1,4 +1,4 @@
-# World class government wiki page 
+# World class government
 
 * [Members and roles](https://github.com/WorldClassProgrammers/Government/wiki/Member)
 * [User Stories](https://docs.google.com/document/d/1tXtYHbpTkZ2pUNWvH4ASwgxxKqY19f0QVmpULVTdOUc/edit?usp=sharing)
