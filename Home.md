@@ -14,7 +14,7 @@
 ### Project members
 
 |Student id|Name|Roles|
-|----------|----|---|---|---|
+|----------|----|-----|
 |6210545556|Peerasu Watanasirang|Product Owner|
 |6210545611|Sahadporn Charnlertlakha|Scrum Master|
 |6210546650|Chanathip Thumkanon|Developer|
