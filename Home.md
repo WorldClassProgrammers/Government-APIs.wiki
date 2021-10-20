@@ -11,6 +11,8 @@
 * [Database Design](https://www.figma.com/file/Uo93T0dabbvsBekNB4yDIj/Untitled?node-id=0%3A1)
 * [Development Process Measurement](https://docs.google.com/document/d/1rT3SJUwy5FcSP1yQIwI7cGakjH18EPQiwuM3vUX5LRw/edit)
 
+### Project members
+
 ### Vision
 
 The online vaccination system we currently have isn’t quite efficient enough for everyone. Thus, it may cause inconvenience for citizens in need of the vaccine and may lead to an outbreak again if not managed properly.  We have a goal to improve the system to become fully fledged and functional, as well as robust.
