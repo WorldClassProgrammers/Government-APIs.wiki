@@ -13,6 +13,27 @@
 
 ### Project members
 
+|Student id|Name|   |   |   |
+|----------|----------------------|---|---|---|
+|6210545556|Peerasu Watanasirang|   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+### Product Owner
+
+- 6210545556: Peerasu Watanasirang
+
+### Scrum Master
+
+- 6210545611: Sahadporn Charnlertlakha
+
+### Development Team
+
+- 6210546650: Chanathip Thumkanon
+- 6210545599: Phuwanut Jiamwatthanaloet
+- 6210545475: Nutta Sittipongpanich
+- 6210545629: Sahatsawat Kanpai
+- 6210545505: Nanthakarn Limkool
+- 6210546382: Kittitouch Ingkasompob
 ### Vision
 
 The online vaccination system we currently have isn’t quite efficient enough for everyone. Thus, it may cause inconvenience for citizens in need of the vaccine and may lead to an outbreak again if not managed properly.  We have a goal to improve the system to become fully fledged and functional, as well as robust.
