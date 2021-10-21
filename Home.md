@@ -10,7 +10,7 @@ Therefore, in this project we aim to simulate the government involvement in the 
 
 ## Index
 
-### [Getting started]()
+### [Getting started](https://github.com/WorldClassProgrammers/Government-APIs/blob/master/README.md)
 
 ### Project documents
 * [User Stories](https://docs.google.com/document/d/1tXtYHbpTkZ2pUNWvH4ASwgxxKqY19f0QVmpULVTdOUc/edit?usp=sharing)
