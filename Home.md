@@ -1,7 +1,5 @@
 # World class government
-Welcome to our project wiki page!
-
-### Background
+Welcome to our government module project wiki page!
 
 ### Vision
 
