@@ -12,9 +12,9 @@ Therefore, in this project we aim to simulate the government involvement in the 
 ### [Getting started](https://github.com/WorldClassProgrammers/Government-APIs/blob/master/README.md)
 
 ### Project documents
-* [User Stories](https://docs.google.com/document/d/1tXtYHbpTkZ2pUNWvH4ASwgxxKqY19f0QVmpULVTdOUc/edit?usp=sharing)
 * [Team Skill Datasheet](https://docs.google.com/spreadsheets/d/1LEf5h4uIVTFKZzeu9io--f1So8DK-hZqu0aDajcrFTo/edit?usp=sharing)
 * [Team Schedule](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Team-schedule)
+* [User Stories](https://docs.google.com/document/d/1tXtYHbpTkZ2pUNWvH4ASwgxxKqY19f0QVmpULVTdOUc/edit?usp=sharing)
 * [Budget Plan](https://docs.google.com/spreadsheets/d/19NCo9d5orwrmvNgDK4FYuY4bC9cEkzL4_HHXduuNfgI/edit#gid=0)
 * [APIs Data format](https://codeshare.io/dwA9YR)
 * [Database Design](https://www.figma.com/file/Uo93T0dabbvsBekNB4yDIj/Untitled?node-id=0%3A1)
