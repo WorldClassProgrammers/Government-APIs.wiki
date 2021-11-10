@@ -15,7 +15,7 @@ Therefore, in this project we aim to simulate the government involvement in the 
 * [User Stories](https://docs.google.com/document/d/1lUvlx2cXInQqyNOVJZyDM9oaGo5P7ET6XYeWyHP2Ov0)
 * [APIs Data format](https://codeshare.io/dwA9YR)
 * [Database Design](https://www.figma.com/file/Uo93T0dabbvsBekNB4yDIj/Untitled?node-id=0%3A1)
-* [Budget Plan](https://docs.google.com/spreadsheets/d/19NCo9d5orwrmvNgDK4FYuY4bC9cEkzL4_HHXduuNfgI)
+* [Budget Plan](https://docs.google.com/spreadsheets/d/1eIG8L4oMMR44E1pC0w4HBbYNrQicK3D8rTGN-L7EaP8)
 * [Team Skill Datasheet](https://docs.google.com/spreadsheets/d/1LEf5h4uIVTFKZzeu9io--f1So8DK-hZqu0aDajcrFTo)
 * [Team Schedule](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Team-schedule)
 
