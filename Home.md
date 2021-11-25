@@ -19,11 +19,12 @@ Therefore, in this project we aim to simulate the government involvement in the 
 * [Team Skill Datasheet](https://docs.google.com/spreadsheets/d/1LEf5h4uIVTFKZzeu9io--f1So8DK-hZqu0aDajcrFTo)
 * [Team Schedule](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Team-schedule)
 
-### Project progress presentation
+### Project related presentation
 * [API plan, Budget](https://docs.google.com/presentation/d/1vbTOBxQOzeq9d2aJ5UJEnBknZ0ZM4fCwYn7g_SCfLZs)
 * [Measurement analysis](https://docs.google.com/presentation/d/1wk4j0vujUxkrHW1kfcjtRcRwmkduuKOPmGDF2R3lPSo)
 * [Configuration Management](https://docs.google.com/presentation/d/1Qvc9KdeaVoLTjloJtc2kzNTexUxYNRkJvyqCF_Io7J4)
 * [Process Monitoring control](https://docs.google.com/presentation/d/1rQCvSgMlxUKSoHC3HojLX9O0rwzl5V9tLQeIS4f7Vqk)
+* [Quality Assurance for flamby group](https://docs.google.com/presentation/d/1Ii1kVfvZLNmuqfAH6w2WBu67NOqi6MWIRLdLeIuX_oE)
 
 ### Project members
 
