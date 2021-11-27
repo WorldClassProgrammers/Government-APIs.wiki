@@ -42,3 +42,4 @@ Github repository
 
 
 ## Access control
+Everyone in the group has access to update the code but needs other approval to merge their branch to master.
