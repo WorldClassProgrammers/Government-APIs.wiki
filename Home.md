@@ -22,7 +22,7 @@ Plan and design
 * [Database Design](https://www.figma.com/file/Uo93T0dabbvsBekNB4yDIj/Untitled?node-id=0%3A1)
 
 Software process
-* [Measurement analysis](https://docs.google.com/presentation/d/1wk4j0vujUxkrHW1kfcjtRcRwmkduuKOPmGDF2R3lPSo)
+* [Measurement analysis](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Measurement-Analysis)
 * [Configuration Management](https://docs.google.com/presentation/d/1Qvc9KdeaVoLTjloJtc2kzNTexUxYNRkJvyqCF_Io7J4)
 * [Process Monitoring control](https://docs.google.com/presentation/d/1rQCvSgMlxUKSoHC3HojLX9O0rwzl5V9tLQeIS4f7Vqk)
 * [Quality Assurance from _flamby_](https://docs.google.com/presentation/d/1vxgoyYxfS773_D230VgdBo-CW5R0_5MIb47v_F0vxpA)
