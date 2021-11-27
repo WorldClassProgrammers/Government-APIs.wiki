@@ -1,8 +1,17 @@
 [Presentation](https://docs.google.com/presentation/d/1rQCvSgMlxUKSoHC3HojLX9O0rwzl5V9tLQeIS4f7Vqk)
 
-# Progress against the schedule
+## Progress against the schedule
 
-
+![Gantt](https://github.com/WorldClassProgrammers/Government-APIs/blob/master/static/images/Gantt.jpg)
 
 According to the present date of the writing of this presentation (10th 11 2021), all tasks up to T8 are already completed. All that is left is minor refactoring and testing with other service groups.
 
+## Attributes of the work products and tasks
+
+[Daily task contribution spreadsheet](https://docs.google.com/spreadsheets/d/1WdfqXG2RsBfdOBNeCKntTunoe6qcLG_9rTGBIXjEyH4)
+
+## Attributes of the work products and tasks
+
+## Knowledge and Skills
+
+Overall, the person who excels the most in using Github is Nanthakarn. Most members of the team have a decent knowledge of google doc and google sheet. Furthermore, Nutta has the skills in designing google slides. While Chanathip and Sahatsawat have the skill in Figma.
