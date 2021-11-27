@@ -25,10 +25,10 @@ Software process
 * [Measurement analysis](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Measurement-Analysis)
 * [Configuration Management](https://docs.google.com/presentation/d/1Qvc9KdeaVoLTjloJtc2kzNTexUxYNRkJvyqCF_Io7J4)
 * [Process Monitoring control](https://docs.google.com/presentation/d/1rQCvSgMlxUKSoHC3HojLX9O0rwzl5V9tLQeIS4f7Vqk)
-* [Quality Assurance from _flamby_](https://docs.google.com/presentation/d/1vxgoyYxfS773_D230VgdBo-CW5R0_5MIb47v_F0vxpA)
+* [Quality Assurance _flamby_ -> _WCG_](https://docs.google.com/presentation/d/1vxgoyYxfS773_D230VgdBo-CW5R0_5MIb47v_F0vxpA)
 
 Extra
-* [Quality Assurance of _flamby_ by _WCG_](https://docs.google.com/presentation/d/1Ii1kVfvZLNmuqfAH6w2WBu67NOqi6MWIRLdLeIuX_oE)
+* [Quality Assurance of _WCG_ -> _flamby_](https://docs.google.com/presentation/d/1Ii1kVfvZLNmuqfAH6w2WBu67NOqi6MWIRLdLeIuX_oE)
 
 ### Project members
 
