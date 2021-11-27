@@ -4,17 +4,17 @@
 
 ## Configuration management system
 
-### Storage location
+### Document storage location
 Github wiki
 
-### Arrangement method
+### Document arrangement method
 * Arrange presentation slides in order of presentation week
 * Split into Team schedule documents and project associated documents
 
-### Change control
+### Document change control
 Update after merging a branch, by the branch owner. Also, assign a member to refactor document format.
 
-### Backup
+### Document backup
 * Google drive
 * Local thumb drive
 * Git commit
@@ -26,17 +26,17 @@ Only people who are responsible for writing and editing documents have editing a
 
 ## Configuration management system
 
-### Storage location
+### Source code storage location
 Github repository
 
-### Naming convention
+### Source code naming convention
 * Github repository: kebab-case
 * Project(python): PEP8, snake_case, docstrings
 
-### Change control
+### Source code change control
 * Github repository/organization service?
 
-### Backup
+### Source code backup
 * Github commit history
 * Local drive
 
