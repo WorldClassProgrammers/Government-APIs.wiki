@@ -2,13 +2,13 @@
 
 # Document
 
-## Document storage
+### Document storage
 Github wiki
 
-## Document arrangement method
+### Document arrangement method
 * Arrange presentation slides in order of presentation week
 * Split into Team schedule documents and project associated documents
 
-## Change control
+### Change control
 
 # Source code
