@@ -34,7 +34,9 @@ Github repository
 * Project(python): PEP8, snake_case, docstrings
 
 ### Source code change control
-* Github repository/organization service?
+* Github pull requests
+* Github version control
+* Ask for permission from the one who responsible for each task before editing theirs
 
 ### Source code backup
 * Github commit history
