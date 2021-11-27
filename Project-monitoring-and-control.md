@@ -23,4 +23,6 @@ Overall, the person who excels the most in using Github is Nanthakarn. Most memb
 ## Records of data management
 * [Github wiki homepage](https://github.com/WorldClassProgrammers/Government-APIs/wiki)
 * [Google drive folder](https://drive.google.com/drive/folders/14aTD-OAsC8YU1hI0wUvZr0oLK__3iwc2?usp=sharing)
-* Local folder: Some documents are still in use so the local drive needs update weekly/monthly and distributed to many members in case of data loses.
+* Local folder
+
+Some documents are still in use so the local drive needs update weekly/monthly and distributed to many members in case of data loses.
