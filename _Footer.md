@@ -1,1 +1,0 @@
-[Return to home](https://github.com/WorldClassProgrammers/Government-APIs/wiki)
