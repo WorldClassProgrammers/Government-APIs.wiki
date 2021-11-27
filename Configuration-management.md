@@ -1,6 +1,6 @@
 [Presentation](https://docs.google.com/presentation/d/1Qvc9KdeaVoLTjloJtc2kzNTexUxYNRkJvyqCF_Io7J4)
 
-## Document
+## Documents
 
 ### Storage location
 Github wiki
