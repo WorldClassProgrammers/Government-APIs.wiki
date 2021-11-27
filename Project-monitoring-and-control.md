@@ -7,10 +7,8 @@
 According to the present date of the writing of this presentation (10th 11 2021), all tasks up to T8 are already completed. All that is left is minor refactoring and testing with other service groups.
 
 ## Attributes of the work products and tasks
-
-![Tasks](https://github.com/WorldClassProgrammers/Government-APIs/blob/master/static/images/Daily_tasks.jpg)
-
 [Daily task contribution](https://docs.google.com/spreadsheets/d/1WdfqXG2RsBfdOBNeCKntTunoe6qcLG_9rTGBIXjEyH4)
+![Tasks](https://github.com/WorldClassProgrammers/Government-APIs/blob/master/static/images/Daily_tasks.jpg)
 
 ## Knowledge and Skills
 
