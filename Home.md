@@ -24,8 +24,8 @@ Plan and design
 
 Software process
 * [Measurement analysis](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Measurement-Analysis)
-* [Configuration management](https://docs.google.com/presentation/d/1Qvc9KdeaVoLTjloJtc2kzNTexUxYNRkJvyqCF_Io7J4)
-* [Project monitoring and control](https://docs.google.com/presentation/d/1rQCvSgMlxUKSoHC3HojLX9O0rwzl5V9tLQeIS4f7Vqk)
+* [Configuration management](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Configuration-management)
+* [Project monitoring and control](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Project-monitoring-and-control)
 * [Quality sassurance from _flamby_ -> _WCG_](https://docs.google.com/presentation/d/1vxgoyYxfS773_D230VgdBo-CW5R0_5MIb47v_F0vxpA)
 
 Extra
