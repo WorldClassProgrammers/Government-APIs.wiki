@@ -1,4 +1,4 @@
-# World Class Government: WCG
+# World class government: WCG
 Welcome to our government module project wiki page!
 
 ### Vision
@@ -11,26 +11,27 @@ Therefore, in this project we aim to simulate the government involvement in the 
 
 ### [Getting started](https://github.com/WorldClassProgrammers/Government-APIs/blob/master/README.md)
 
-### Project Documents
-* [User Stories](https://docs.google.com/document/d/1lUvlx2cXInQqyNOVJZyDM9oaGo5P7ET6XYeWyHP2Ov0)
-* [Team Schedule](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Team-schedule)
+### Project documents
+[Google drive folder](https://drive.google.com/drive/folders/14aTD-OAsC8YU1hI0wUvZr0oLK__3iwc2?usp=sharing)
+* [User stories](https://docs.google.com/document/d/1lUvlx2cXInQqyNOVJZyDM9oaGo5P7ET6XYeWyHP2Ov0)
+* [Team schedule](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Team-schedule)
 
-Plan and Design
-* [Budget Plan](https://docs.google.com/spreadsheets/d/1eIG8L4oMMR44E1pC0w4HBbYNrQicK3D8rTGN-L7EaP8)
+Plan and design
+* [Budget plan](https://docs.google.com/spreadsheets/d/1eIG8L4oMMR44E1pC0w4HBbYNrQicK3D8rTGN-L7EaP8)
 * [API plan, Budget](https://docs.google.com/presentation/d/1vbTOBxQOzeq9d2aJ5UJEnBknZ0ZM4fCwYn7g_SCfLZs)
 * [API format](https://codeshare.io/dwA9YR)
-* [Database Design](https://www.figma.com/file/Uo93T0dabbvsBekNB4yDIj/Untitled?node-id=0%3A1)
+* [Database design](https://www.figma.com/file/Uo93T0dabbvsBekNB4yDIj/Untitled?node-id=0%3A1)
 
-Software Process
-* [Measurement Analysis](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Measurement-Analysis)
-* [Configuration Management](https://docs.google.com/presentation/d/1Qvc9KdeaVoLTjloJtc2kzNTexUxYNRkJvyqCF_Io7J4)
-* [Project Monitoring and Control](https://docs.google.com/presentation/d/1rQCvSgMlxUKSoHC3HojLX9O0rwzl5V9tLQeIS4f7Vqk)
-* [Quality Assurance from_flamby_ -> _WCG_](https://docs.google.com/presentation/d/1vxgoyYxfS773_D230VgdBo-CW5R0_5MIb47v_F0vxpA)
+Software process
+* [Measurement analysis](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Measurement-Analysis)
+* [Configuration management](https://docs.google.com/presentation/d/1Qvc9KdeaVoLTjloJtc2kzNTexUxYNRkJvyqCF_Io7J4)
+* [Project monitoring and control](https://docs.google.com/presentation/d/1rQCvSgMlxUKSoHC3HojLX9O0rwzl5V9tLQeIS4f7Vqk)
+* [Quality sassurance from _flamby_ -> _WCG_](https://docs.google.com/presentation/d/1vxgoyYxfS773_D230VgdBo-CW5R0_5MIb47v_F0vxpA)
 
 Extra
-* [Quality Assurance from _WCG_ -> _flamby_](https://docs.google.com/presentation/d/1Ii1kVfvZLNmuqfAH6w2WBu67NOqi6MWIRLdLeIuX_oE)
+* [Quality assurance from _WCG_ -> _flamby_](https://docs.google.com/presentation/d/1Ii1kVfvZLNmuqfAH6w2WBu67NOqi6MWIRLdLeIuX_oE)
 
-### Project Members
+### Project members
 
 |Student id|Name|Roles|
 |----------|----|-----|
@@ -43,4 +44,4 @@ Extra
 |6210545599|Phuwanut Jiamwatthanaloet​|Developer|
 |6210545629|Sahatsawat Kanpai​|Developer|
 
-[Project Members Skills Datasheet](https://docs.google.com/spreadsheets/d/1LEf5h4uIVTFKZzeu9io--f1So8DK-hZqu0aDajcrFTo)
+[Project members skills datasheet](https://docs.google.com/spreadsheets/d/1LEf5h4uIVTFKZzeu9io--f1So8DK-hZqu0aDajcrFTo)
