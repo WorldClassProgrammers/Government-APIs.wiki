@@ -1,4 +1,4 @@
-# World class government: WCG
+# World Class Government: WCG
 Welcome to our government module project wiki page!
 
 ### Vision
