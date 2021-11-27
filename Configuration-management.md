@@ -2,7 +2,7 @@
 
 ## Document
 
-### Storage
+### Storage location
 Github wiki
 
 ### Arrangement method
