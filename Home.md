@@ -12,7 +12,7 @@ Therefore, in this project we aim to simulate the government involvement in the 
 ### [Getting started](https://github.com/WorldClassProgrammers/Government-APIs/blob/master/README.md)
 
 ### Project documents
-[Google drive folder](https://drive.google.com/drive/folders/14aTD-OAsC8YU1hI0wUvZr0oLK__3iwc2?usp=sharing)
+
 * [User stories](https://docs.google.com/document/d/1lUvlx2cXInQqyNOVJZyDM9oaGo5P7ET6XYeWyHP2Ov0)
 * [Team schedule](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Team-schedule)
 
@@ -30,6 +30,7 @@ Software process
 
 Extra
 * [Quality assurance from _WCG_ -> _flamby_](https://docs.google.com/presentation/d/1Ii1kVfvZLNmuqfAH6w2WBu67NOqi6MWIRLdLeIuX_oE)
+* [Backup Google drive folder](https://drive.google.com/drive/folders/14aTD-OAsC8YU1hI0wUvZr0oLK__3iwc2?usp=sharing)
 
 ### Project members
 
