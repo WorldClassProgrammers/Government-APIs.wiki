@@ -15,3 +15,7 @@ According to the present date of the writing of this presentation (10th 11 2021)
 [Project members skills](https://docs.google.com/spreadsheets/d/1LEf5h4uIVTFKZzeu9io--f1So8DK-hZqu0aDajcrFTo)
 
 Overall, the person who excels the most in using Github is Nanthakarn. Most members of the team have a decent knowledge of google doc and google sheet. Furthermore, Nutta has the skills in designing google slides. While Chanathip and Sahatsawat have the skill in Figma.
+
+## Records of commitment reviews
+
+## Records of data management
