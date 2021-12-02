@@ -26,7 +26,7 @@ Software process
 * [Measurement analysis](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Measurement-Analysis)
 * [Configuration management](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Configuration-management)
 * [Project monitoring and control](https://github.com/WorldClassProgrammers/Government-APIs/wiki/Project-monitoring-and-control)
-* [Quality sassurance from _flamby_ -> _WCG_](https://docs.google.com/presentation/d/1vxgoyYxfS773_D230VgdBo-CW5R0_5MIb47v_F0vxpA)
+* [Quality assurance from _flamby_ -> _WCG_](https://docs.google.com/presentation/d/1vxgoyYxfS773_D230VgdBo-CW5R0_5MIb47v_F0vxpA)
 * [Quality assurance from _WCG_ -> _flamby_](https://docs.google.com/presentation/d/1Ii1kVfvZLNmuqfAH6w2WBu67NOqi6MWIRLdLeIuX_oE)
 
 ### Project members
